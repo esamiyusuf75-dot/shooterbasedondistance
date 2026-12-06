@@ -20,4 +20,8 @@ public final class Constants {
     public static final double kminAngleDeg = 0.0;
     public static final double kmaxAngleDeg = 90.0;
   }
+  public static class shooterConstants{
+    public static final int kshooterMotorCanId = 5;
+  }
 }
+
